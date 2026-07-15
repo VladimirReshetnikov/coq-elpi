@@ -2,7 +2,7 @@
  (name elpi_tc_plugin)
  (public_name rocq-elpi.tc)
  (flags :standard -w -27)
- (preprocess (pps ppx_optcomp -- -cookie "ppx_optcomp.env=env ~coq:(Defined \"%{coq:version.major}.%{coq:version.minor}\")"))
+ (preprocess (pps ppx_optcomp -- -cookie "ppx_optcomp.env=env ~coq:(Defined \"9.2\")"))
  (libraries rocq-runtime.plugins.ltac rocq-runtime.vernac rocq-elpi.elpi))
 
 (coq.pp
